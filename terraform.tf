@@ -3,14 +3,16 @@
 
 terraform {
 
+/*
   cloud {
-    organization = "organization-name"
+    organization = "Terraform-sai"
 
     workspaces {
       name = "learn-terraform"
     }
   }
 
+*/
   required_providers {
     aws = {
       source  = "hashicorp/aws"
